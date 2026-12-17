@@ -44,5 +44,5 @@ Transactions and budget settings are stored in the browser's LocalStorage. They 
 - Browser LocalStorage
 
 ## Notes
-
+SpendWise is deployed using Github Pages.
 This is a frontend portfolio project. It uses illustrative sample transactions and does not connect to a bank, payment service or financial institution.
